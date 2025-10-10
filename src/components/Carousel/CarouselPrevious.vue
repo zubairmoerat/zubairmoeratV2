@@ -7,7 +7,7 @@ const carousel = inject<any>("carousel");
 
 <template>
     <button
-        class="absolute h-8 w-8 rounded-full border border-slate-300 bg-white shadow flex items-center justify-center"
+        class="absolute h-8 w-8 rounded-full border border-slate-300 bg-white shadow hidden md:flex items-center justify-center"
         :class="carousel.orientation === 'horizontal'
             ? '-left-12 top-1/2 -translate-y-1/2'
             : '-top-12 left-1/2 -translate-x-1/2 rotate-90'" :disabled="!carousel.state.canScrollPrev"

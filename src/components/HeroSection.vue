@@ -3,8 +3,7 @@
         <div class="container mx-auto text-center">
             <div class="fade-in">
                 <div class="mb-8">
-                    <img src="https://iili.io/JW5qdoG.jpg" alt="Me" loading="lazy"
-                        class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-blue-200 shadow-lg">
+                    <img src="https://iili.io/JW5qdoG.jpg" alt="Me" loading="lazy" class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-blue-200 shadow-lg">
                 </div>
                 <h1 class="text-5xl md:text-7xl font-bold text-slate-900 mb-6">
                     Zubair Moerat

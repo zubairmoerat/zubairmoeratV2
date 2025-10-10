@@ -27,9 +27,9 @@
 
                     <div class="space-y-8">
                         <div class="relative group">
-                            <img src="https://iili.io/JN87gpf.jpg" alt="me" class="w-80 h-80 rounded-lg shadow-lg" />
+                            <img src="https://iili.io/JN87gpf.jpg" alt="me" class="w-70 rounded-lg shadow-lg" />
                             <div
-                                class="absolute inset-0 bg-gradient-to-br from-blue-600 to-purple-600 rounded-lg opacity-20 group-hover:opacity-10 transition-opacity duration-200">
+                                class="absolute inset-0 w-80 bg-gradient-to-br from-blue-600 to-purple-600 rounded-lg opacity-20 group-hover:opacity-10 transition-opacity duration-200">
                             </div>
                         </div>
                         <div class="grid grid-cols-3 gap-4">
@@ -43,22 +43,20 @@
                             <h3 class="text-lg font-semibold text-slate-900 mb-4 text-center">
                                 Technical Badges
                             </h3>
-                            <Carousel :opts="{ align: 'start', loop: true }" class="w-full max-w-sm mx-auto">
+                            <Carousel :opts="{ align: 'start', loop: true }">
                                 <CarouselContent>
                                     <CarouselItem v-for="item in myStore.badges" :key="item.id">
                                         <div class="p-1">
-                                            <div
-                                                class="bg-white rounded-lg shadow-sm border border-slate-200 p-4 text-center h-full">
+                                            <div class="bg-white rounded-lg shadow-sm border border-slate-200 p-4 text-center h-full w-60 mx-auto">
                                                 <img :src="item.image" :alt="item.cert" class="w-24 h-24 mx-auto"
-                                                    loading="lazy" />
-                                                <h4 class="font-medium text-slate-900 text-xs mb-1 leading-tight">{{
-                                                    item.cert }}</h4>
+                                                loading="lazy" />
+                                                <h4 class="font-medium text-slate-900 text-xs mb-1 leading-tight">{{item.cert }}</h4>
                                             </div>
                                         </div>
                                     </CarouselItem>
                                 </CarouselContent>
-                                <CarouselPrevious />
-                                <CarouselNext />
+                                <CarouselPrevious class="hidden md:flex ml-12"/>
+                                <CarouselNext class="hidden md:flex mr-12"/>
                             </Carousel>
                         </div>
                     </div>

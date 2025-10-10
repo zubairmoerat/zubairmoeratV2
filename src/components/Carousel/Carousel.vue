@@ -67,7 +67,7 @@ provide("carousel", {
 </script>
 
 <template>
-    <div class="relative w-full" role="region" aria-roledescription="carousel">
+    <div class="relative" role="region" aria-roledescription="carousel">
         <slot />
     </div>
 </template>
